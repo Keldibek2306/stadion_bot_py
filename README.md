@@ -101,4 +101,4 @@ MIT License
 
 ## 👤 Muallif
 
-Sizning ismingiz
+Keldibek Shamsiyev
